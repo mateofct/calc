@@ -1,0 +1,29 @@
+i. Identifique las clases y lo que éstas representan. Luego, establezca una descripción textual breve del contexto problema.
+
+R// A) Las clases son:
+-Calculadora: Hace operaciones matemáticas con dos operandos.
+-CarroCompra: Es la representación de un carrito de compras con productos que guarda sus cantidades y precios como matrices, y luego calcula el monto total del carrito.
+
+B) Contexto del problema: Es una simulación de lo que sería el proceso de cálculo del monto total de un carrito de compras. El carrito tiene los datos de precio y cantidad de artículos y envía estos datos a la calculadora, la cual multiplica el precio del artículo por su cantidad.
+
+ii. Analice los atributos y métodos de cada clase, luego, identifique las relaciones existentes entre las clases identificadas y establezca una descripción textual breve del contexto problema.
+
+R// A) Clase Calculadora:
+-Atributos: n1 y n2 privados de tipo int.
+-Métodos: Un constructor, sumar() y multiplicar() que arrojan un int, así como setN1() y setN2() que modifican el estado del atributo.
+
+B) Clase CarroCompra:
+-Atributos: productos con precio y cantidad de forma matricial [2][5].
+-Métodos: Constructor, calcularTotal() que suma el subtotal del carrito y subtotal() que, recibiendo cantidad y precio, le envía esos datos a la calculadora. por ultimo, mostrarTotal() que simplemente muestra el resultado.
+
+C) Relaciones existentes: Hay una dependencia entre CarroCompra y Calculadora, ya que CarroCompra usa a Calculadora en el método subtotal() de forma temporal. No es asociación porque la calculadora se inicia y se termina al terminar subtotal().
+
+D) Contexto del problema: El mismo de la respuesta anterior...
+
+iii. De lo anterior, establezca una representación detallada del código fuente, usando un diagrama de clases UML y la herramienta de modelado Visual Paradigm.
+
+R// Revisar Release N°1 del repositorio!!
+
+iv. Genere un código fuente Java a partir de su modelo de clases, de forma automática.
+
+R// Revisar Release N°1 del repositorio!!
